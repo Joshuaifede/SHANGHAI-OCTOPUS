@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Shanghai Octopus - A Taste of the Orient</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body class="menu-page">
+    <header class="header menu-header-alt">
+      <div class="logo">
+        <img src="images/logo.jpeg" alt="Shanghai Octopus Logo" />
+        <span>SHANGHAI OCTOPUS</span>
+      </div>
+      <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+           <li><a href="reservations.html">Reservations</a></li>
+          <!-- <li><a href="#dining-packages">Dining Packages</a></li> -->
+          <!-- <li><a href="#shanghai-box">Shanghai Box</a></li> -->
+        </ul>
+      </nav>
+      <div class="header-right">
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Search menu..." />
+        </div>
+        <button class="btn btn-red">Book a Table</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="menu-hero reveal">
+        <div
+          class="menu-hero-bg"
+          style="background-image: url(&quot;images/hero image.png&quot;)">
+          <div class="menu-hero-overlay"></div>
+          <div class="menu-hero-content">
+            <span class="location-badge">ENUGU, NIGERIA</span>
+            <h1 class="menu-hero-title">A Taste of the Orient</h1>
+            <p class="menu-hero-subtitle">
+              Experience a refined fusion of traditional Chinese flavors and
+              modern culinary artistry at the heart of Enugu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="menu-tabs">
+        <ul class="tab-list">
+          <li class="tab-item active">
+            <a href="#regular-dining">Regular Dining</a>
+          </li>
+          <li class="tab-item">
+            <a href="#dining-packages">Dining Packages</a>
+          </li>
+          <li class="tab-item"><a href="#shanghai-box">Shanghai Box</a></li>
+        </ul>
+        <div class="tab-indicator"></div>
+      </nav>
+
+      <div class="menu-sections">
+        <!-- Starters Section -->
+        <section class="menu-category" id="starters">
+          <div class="category-header">
+            <h2>Starters</h2>
+            <div class="header-line"></div>
+          </div>
+          <div class="menu-items-grid grid-3">
+            <div class="food-card reveal">
+              <div class="food-image">
+                <img src="images/food img 1.png" alt="Signature Bao Buns" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Signature Bao Buns</h3>
+                  <span class="price">₦8,500</span>
+                </div>
+                <p>Steamed buns with soy-glazed pork or organic tofu.</p>
+              </div>
+            </div>
+            <div class="food-card reveal">
+              <div class="food-image">
+                <img src="images/food img 2.png" alt="Chicken Corn Soup" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Chicken Corn Soup</h3>
+                  <span class="price">₦6,000</span>
+                </div>
+                <p>Creamy sweetcorn with shredded chicken and egg drops.</p>
+              </div>
+            </div>
+            <div class="food-card reveal">
+              <div class="food-image">
+                <img src="images/food img 3.png" alt="Crispy Spring Rolls" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Crispy Spring Rolls</h3>
+                  <span class="price">₦5,500</span>
+                </div>
+                <p>Hand-rolled vegetables with sweet chili dipping sauce.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Mains Section -->
+        <section class="menu-category" id="mains">
+          <div class="category-header">
+            <h2>Mains</h2>
+            <div class="header-line"></div>
+          </div>
+          <div class="menu-items-grid grid-2">
+            <div class="food-card-horizontal reveal">
+              <div class="food-image-sq">
+                <img
+                  src="images/food img 4.png"
+                  alt="Octopus Special Fried Rice" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Octopus Special Fried Rice</h3>
+                </div>
+                <p>
+                  Wok-fried Jasmine rice with tender octopus, peas, and shrimp.
+                </p>
+                <div class="food-footer">
+                  <span class="price">₦18,500</span>
+                  <span class="badge badge-gray">HOUSE SPECIAL</span>
+                </div>
+              </div>
+            </div>
+            <div class="food-card-horizontal reveal">
+              <div class="food-image-sq">
+                <img
+                  src="images/food img 5.png"
+                  alt="Sliced Chicken in Oyster Sauce" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Sliced Chicken in Oyster Sauce</h3>
+                </div>
+                <p>Tender chicken strips wok-tossed with garden vegetables.</p>
+                <div class="food-footer">
+                  <span class="price">₦14,200</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Luxury Shellfish Section -->
+        <section class="menu-category" id="luxury-shellfish">
+          <div class="category-header">
+            <h2>Luxury Shellfish</h2>
+            <div class="header-line"></div>
+          </div>
+          <div class="menu-items-grid">
+            <div class="food-card-horizontal reveal luxury-card">
+              <div class="food-image-sq">
+                <img
+                  src="images/food img 6.png"
+                  alt="Ginger & Scallion Lobster" />
+              </div>
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Ginger & Scallion Lobster</h3>
+                </div>
+                <p>
+                  Whole lobster poached in aromatic ginger and spring onion oil.
+                </p>
+                <div class="food-footer">
+                  <span class="price">₦45,000</span>
+                  <span class="badge badge-red">PREMIUM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Special Experiences Section -->
+        <section class="special-experiences">
+          <div class="experience-grid">
+            <div class="experience-card reveal red-border" id="shanghai-box">
+              <div class="experience-content">
+                <div class="experience-header-icon">
+                  <span class="icon">🎁</span>
+                  <h3>Shanghai in a Box</h3>
+                </div>
+                <p>
+                  The ultimate gift set. Our signature box includes 4 varieties
+                  of dim sum, a bottle of premium sake, and traditional
+                  chopsticks. Perfect for home celebrations.
+                </p>
+                <a href="#" class="experience-link-btn"
+                  >Pre-order Now <span>→</span></a
+                >
+              </div>
+            </div>
+
+            <div
+              class="experience-card reveal gold-border"
+              id="dining-packages">
+              <div class="experience-content">
+                <div class="experience-header-icon">
+                  <span class="icon">⭐</span>
+                  <h3>VIP Private Experience</h3>
+                </div>
+                <p>
+                  Host your exclusive gatherings in our private Shanghai Court.
+                  Bespoke 7-course tasting menu curated by Chef Li. Capacity for
+                  up to 12 guests.
+                </p>
+                <a href="#" class="experience-link-btn gold-text"
+                  >Inquire for Booking <span>→</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="images/logo.jpeg" alt="Shanghai Octopus Logo" />
+              <span>SHANGHAI OCTOPUS</span>
+            </div>
+            <p class="footer-description">
+              The pinnacle of Asian fusion in Enugu. A sensory journey through
+              taste, sight, and sound.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h4>QUICK LINKS</h4>
+            <ul>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Gift Cards</a></li>
+              <li><a href="#">Private Events</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-social">
+            <h4>FOLLOW US</h4>
+            <div class="social-icons">
+             <a href="#" class="social-icon"><span><img src="images/icons8-web-48.png" alt="" srcset=""></span></a>
+              <a href="#" class="social-icon"><span><img src="images/icons8-instagram.svg" alt="" srcset=""></span></a>
+            </div>
+          </div>
+
+          <div class="footer-newsletter">
+            <h4>NEWSLETTER</h4>
+            <p>Subscribe for exclusive event invitations.</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Email" required />
+              <button type="submit" class="newsletter-btn">
+                <span>→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Shanghai Octopus. All rights reserved. 21A Nza Street,
+            Independence Layout, Enugu.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
